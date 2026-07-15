@@ -1,6 +1,6 @@
 ## Alexander Budanov
 
-Staff software engineer building production systems across fintech, enterprise, and cloud. Currently solo-shipping **[BugSpotter](https://bugspotter.io)** — an AI-powered bug reporting SaaS with session replay and semantic deduplication.
+Staff software engineer building production systems across fintech, enterprise, and cloud.
 
 ### What I build
 
